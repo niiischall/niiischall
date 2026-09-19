@@ -1,20 +1,16 @@
 # 👋 Hello World
 
-Product Engineer with 5 years of experience building products across fintech, insurance-tech, and prop-tech.
+Full-Stack Product Engineer, 0→1 across the stack
 
-Currently [Acko Insurance](https://www.acko.com).
+Currently at [Acko Insurance](https://www.acko.com).
 
 Past at [Jupiter Money](https://jupiter.money), [GeekyAnts](https://geekyants.com).
 
-🌐 Website: https://www.nischalnikit.xyz
+🌐 Website: [nischalnikit.xyz](https://www.nischalnikit.xyz)
+
+✍️ Blog: [blog.nischalnikit.xyz](https://blog.nischalnikit.xyz)
 
 I enjoy building reliable software, solving user problems, and exploring how systems work under the hood.
-
-Lately, I've been spending time on AI-native development, agentic workflows, and modern web architectures.
-
-My latest published blog: [Mastering React Server Components](https://blog.nischalnikit.xyz/posts/mastering-react-server-components)
-
-My latest project: [DriveScore](https://drivescore.club/)
 
 Interested in:
 - Product Engineering
